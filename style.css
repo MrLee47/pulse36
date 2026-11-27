@@ -1,12 +1,18 @@
 body {
-  background-color: #2b3a4a; /* Sets the outer page background color */
-  margin: 0;                 /* Removes default browser edge gaps */
-  padding: 20px;             /* Gives breathing room around your window */
+  background-color: #16171a;
+  background-image: radial-gradient(#2d3036 1.5px, transparent 1.5px);
+  background-size: 14px 14px;
+  margin: 0;        
+  padding: 30px;            
 }
 
-.window-frame {
-  max-width: 1100px;         /* Stops the box from stretching too wide on big monitors */
-  margin: 0 auto;            /* Centers the box left-to-right automatically */
-  background-color: #c0c0c0; /* Self explanatory */
-  border: 3px solid #404040; /* Draws a border around the box */
+.zine-frame {
+  max-width: 1050px;      
+  margin: 0 auto;     
+  background-color: #e6e4dd; 
+  color: #111111;
+  border: 2px solid #0a0a0a;
+  box-shadow: 6px 6px 0px #0a0a0a;
+  padding: 25px;
+  font-family: "Courier New", Courier, monospace;
 }
