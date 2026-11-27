@@ -15,7 +15,6 @@ body {
   border: 3px solid #0d0d0f;
   outline: 2px solid #ebe8df;
   outline-offset: -7px;
-  box-shadow: 8px 8px 0px #8f1d21; 
   padding: 25px;
   font-family: "Courier New", Courier, monospace;
 }
