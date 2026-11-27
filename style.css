@@ -1,18 +1,21 @@
 body {
-  background-color: #16171a;
-  background-image: radial-gradient(#2d3036 1.5px, transparent 1.5px);
-  background-size: 14px 14px;
-  margin: 0;        
-  padding: 30px;            
+  background-color: #0d0d0f;
+  background-image: radial-gradient(#26262b 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+  margin: 0;
+  padding: 25px;       
 }
 
 .zine-frame {
-  max-width: 1050px;      
-  margin: 0 auto;     
-  background-color: #e6e4dd; 
-  color: #111111;
-  border: 2px solid #0a0a0a;
-  box-shadow: 6px 6px 0px #0a0a0a;
+  max-width: 1100px;
+  min-height: 85vh;
+  margin: 0 auto;
+  background-color: #ebe8df; 
+  color: #0d0d0f;
+  border: 3px solid #0d0d0f;
+  outline: 2px solid #ebe8df;
+  outline-offset: -7px;
+  box-shadow: 8px 8px 0px #8f1d21; 
   padding: 25px;
   font-family: "Courier New", Courier, monospace;
 }
